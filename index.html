@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Engineering Chemistry Study Tracker</title>
+
+<style>
+/* ---------- BASE ---------- */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #020617, #020617);
+    color: #e5e7eb;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 10px;
+    animation: fadeDown 1s ease;
+}
+
+h2 {
+    color: #22d3ee;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 5px;
+    margin-top: 35px;
+}
+
+h3 {
+    color: #a5f3fc;
+    margin-bottom: 10px;
+}
+
+/* ---------- PROGRESS BAR ---------- */
+.progress-container {
+    width: 100%;
+    background: #020617;
+    border-radius: 20px;
+    margin: 15px 0 30px;
+    height: 18px;
+    overflow: hidden;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.6);
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #22d3ee, #38bdf8);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.progress-text {
+    text-align: center;
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+/* ---------- CARDS ---------- */
+.card {
+    background: #020617;
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.45);
+    animation: fadeUp 0.8s ease;
+}
+
+/* ---------- CHECKBOX ---------- */
+label {
+    display: block;
+    margin: 9px 0;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+label:hover {
+    transform: translateX(3px);
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.15);
+}
+
+/* ---------- LINKS ---------- */
+a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #60a5fa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>📘 Engineering Chemistry – Study Tracker</h1>
+
+<div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+</div>
+<div class="progress-text" id="progressText">0% Completed</div>
+
+<!-- UNIT 1 -->
+<h2>UNIT – 1</h2>
+
+<div class="card">
+<h3>💧 Water & Its Treatment</h3>
+
+<label><input type="checkbox"> Introduction to water chemistry</label>
+<label><input type="checkbox"> Hardness of water</label>
+<label><input type="checkbox"> Degree of hardness (ppm)</label>
+<label><input type="checkbox"> EDTA method</label>
+<label><input type="checkbox"> Sedimentation</label>
+<label><input type="checkbox"> Filtration</label>
+<label><input type="checkbox"> Flocculation</label>
+<label><input type="checkbox"> Chlorination</label>
+<label><input type="checkbox"> Break-point chlorination</label>
+<label><input type="checkbox"> Ozonization</label>
+<label><input type="checkbox"> Sludge & Scale</label>
+<label><input type="checkbox"> Lime-Soda process</label>
+<label><input type="checkbox"> Zeolite process</label>
+<label><input type="checkbox"> Demineralization</label>
+<label><input type="checkbox"> Desalination</label>
+
+<a href="https://www.youtube.com/watch?v=I_ALnsSg7ak" target="_blank">▶️ Watch Lecture</a>
+</div>
+
+<div class="card">
+<h3>🧪 Polymers</h3>
+
+<label><input type="checkbox"> Polymer basics</label>
+<label><input type="checkbox"> Degree of polymerization</label>
+<label><input type="checkbox"> Glass transition temperature</label>
+<label><input type="checkbox"> Addition polymerization</label>
+<label><input type="checkbox"> Condensation polymerization</label>
+<label><input type="checkbox"> Molecular weight</label>
+<label><input type="checkbox"> Viscometry method</label>
+<label><input type="checkbox"> PC, ABS, PET</label>
+<label><input type="checkbox"> Epoxy & PU</label>
+<label><input type="checkbox"> Conducting polymers</label>
+
+<a href="https://www.youtube.com/watch?v=qARDt4DXeKI" target="_blank">▶️ Watch Lecture</a>
+</div>
+
+<!-- UNIT 2 -->
+<h2>UNIT – 2</h2>
+
+<div class="card">
+<h3>🔬 Spectroscopy</h3>
+
+<label><input type="checkbox"> UV-Visible</label>
+<label><input type="checkbox"> Fluorescence</label>
+<label><input type="checkbox"> IR spectroscopy</label>
+<label><input type="checkbox"> NMR spectroscopy</label>
+
+<a href="https://www.youtube.com/watch?v=-hsHUi_FyUg" target="_blank">▶️ Watch Lecture</a>
+</div>
+
+<div class="card">
+<h3>⚙️ Corrosion</h3>
+
+<label><input type="checkbox"> Corrosion basics</label>
+<label><input type="checkbox"> Dry corrosion</label>
+<label><input type="checkbox"> Wet corrosion</label>
+<label><input type="checkbox"> Galvanic corrosion</label>
+<label><input type="checkbox"> Pitting & stress corrosion</label>
+<label><input type="checkbox"> Protection methods</label>
+
+<a href="https://www.youtube.com/watch?v=ZOkY3XzJZbQ" target="_blank">▶️ Watch Lecture</a>
+</div>
+
+<div class="card">
+<h3>🧬 Nanochemistry</h3>
+
+<label><input type="checkbox"> Nanomaterials basics</label>
+<label><input type="checkbox"> Classification</label>
+<label><input type="checkbox"> Top-down method</label>
+<label><input type="checkbox"> Bottom-up method</label>
+<label><input type="checkbox"> Carbon nanomaterials</label>
+<label><input type="checkbox"> Applications</label>
+
+<a href="https://www.youtube.com/watch?v=TBV3dZN7Um4" target="_blank">▶️ Watch Lecture</a>
+</div>
+
+<div class="footer">
+✔️ Progress auto-saves • Stay focused • Finish strong
+</div>
+
+<script>
+const checkboxes = document.querySelectorAll("input[type='checkbox']");
+const progressBar = document.getElementById("progressBar");
+const progressText = document.getElementById("progressText");
+
+// Load saved state
+checkboxes.forEach((box, index) => {
+    const saved = localStorage.getItem("chemCheck" + index);
+    if (saved === "true") box.checked = true;
+
+    box.addEventListener("change", () => {
+        localStorage.setItem("chemCheck" + index, box.checked);
+        updateProgress();
+    });
+});
+
+function updateProgress() {
+    const total = checkboxes.length;
+    const checked = document.querySelectorAll("input[type='checkbox']:checked").length;
+    const percent = Math.round((checked / total) * 100);
+    progressBar.style.width = percent + "%";
+    progressText.textContent = percent + "% Completed";
+}
+
+updateProgress();
+</script>
+
+</body>
+</html>
